@@ -1,0 +1,43 @@
+# 剪辑规则：口播短视频剧情
+# 改参数即可复用，无需重做流程。
+
+output:
+  aspect_ratio: "9:16"
+  resolution: [1080, 1920]
+  fps: 30
+  max_duration_sec: 60
+  target_platform: douyin
+  format: mp4
+  codec: h264
+
+editing:
+  max_silence_sec: 0.3        # 超过此时长静音自动剔除
+  jump_cut: true              # 口播用跳剪去停顿/口头禅
+  min_clip_sec: 1.2           # 单镜头最短时长
+  filler_words: [嗯, 啊, 那个, 就是说, 然后]
+  keep_breath: false
+  scene_change_transition: fade_200ms
+
+subtitle:
+  enabled: true
+  font: "思源黑体 Bold"
+  font_size: 48
+  color: "#FFFFFF"
+  stroke_color: "#000000"
+  stroke_width: 3
+  position: bottom_center
+  max_chars_per_line: 15
+  keyword_highlight: true     # 分镜表"字幕关键词"高亮
+  keyword_color: "#FFD700"
+
+audio:
+  voice_volume: 1.0
+  bgm_volume: 0.15
+  ducking: true               # 人声出现时 BGM 自动压低
+  fade_in_sec: 0.5
+  fade_out_sec: 0.8
+
+thumbnail:
+  enabled: true
+  source_frame: hook          # 用前 3 秒钩子帧
+  text_overlay: true

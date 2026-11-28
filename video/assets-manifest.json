@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "note": "登记原始素材。id 与 shot-list.md 的素材 ID 对应。",
+  "assets": [
+    {
+      "id": "A01",
+      "path": "video/raw/01_开场_01.mp4",
+      "type": "video",
+      "duration_sec": 3.5,
+      "shot": "01",
+      "tags": ["口播", "正面中景", "钩子"],
+      "status": "ready"
+    },
+    {
+      "id": "A02",
+      "path": "video/raw/02_转折_01.mp4",
+      "type": "video",
+      "duration_sec": 5.2,
+      "shot": "02",
+      "tags": ["口播", "特写", "转折"],
+      "status": "ready"
+    }
+  ]
+}
